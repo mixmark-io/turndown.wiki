@@ -64,7 +64,7 @@ GitHub Flavoured Markdown extensions will be moved to a plugin (to be released s
 **Before**
 
 ```js
-var md = toMarkdown(stringOfHTML, { gem: })
+var md = toMarkdown(stringOfHTML, { gfm: true })
 ```
 
 **After**
