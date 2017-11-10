@@ -57,7 +57,7 @@ turndownService.addRule('strikethrough', {
 turndownService.turndown(stringOfHTML)
 ```
 
-## GitHub Flavoured Markdown
+## :octocat: GitHub Flavoured Markdown
 
 GitHub Flavoured Markdown extensions will be moved to a plugin (to be released soon).
 
