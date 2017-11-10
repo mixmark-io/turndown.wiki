@@ -59,7 +59,7 @@ turndownService.turndown(stringOfHTML)
 
 ## :octocat: GitHub Flavoured Markdown
 
-GitHub Flavoured Markdown extensions will be moved to a plugin (to be released soon).
+GitHub Flavoured Markdown extensions have moved to a plugin: https://github.com/domchristie/turndown-plugin-gfm.
 
 **Before**
 
