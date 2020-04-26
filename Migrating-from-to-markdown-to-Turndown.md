@@ -69,7 +69,7 @@ var md = toMarkdown(stringOfHTML, { gfm: true })
 
 **After**
 ```js
-var gfm = require(’turndown-plugin-gfm’).gfm
+var gfm = require('turndown-plugin-gfm').gfm
 var turndownService = new TurndownService()
 turndownService.use(gfm)
 turndownService.turndown(stringOfHTML)
